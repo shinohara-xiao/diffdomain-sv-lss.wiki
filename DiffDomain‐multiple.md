@@ -1,6 +1,8 @@
 ### GM12878 vs K562
 ```
 # 后缀为nona为删除缺失值的文件
+cd 172.25.49.139:~diffDomain
+
 python diffdomain-py3/diffdomains.py dvsd multiple \
 /lanec2_home/zhangx/data/GSE63525_GM12878_insitu_primary+replicate_combined.hic \
 /lanec2_home/zhangx/data/GSE63525_K562_combined.hic \
