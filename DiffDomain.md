@@ -78,7 +78,7 @@ python diffdomains_sv_lss.py dvsd multiple \
 ```
 
 ```
-python diffdomains_sv_lss.py dvsd multiple /lanec1_home/duyy/GSE162976/GSM4969660_NHA-un-hic.hic /lanec1_home/duyy/GSE162976/GSM4969657_DIPGXIII-un-hic.hic /lanec1_home/duyy/tadlist/GSE162976_tadlist/GSM4969660_NHA-un-tadlist.bed --ofle /lanec3_home/zhangx/diffDomain/data/NHA_vs_DIPGXIII_25000_lss_sv.txt --reso 25000
+python diffdomains_sv_lss.py dvsd multiple /lanec1_home/duyy/GSE162976/GSM4969660_NHA-un-hic.hic /lanec1_home/duyy/GSE162976/GSM4969657_DIPGXIII-un-hic.hic /lanec1_home/duyy/tadlist/GSE162976_tadlist/GSM4969660_NHA-un-tadlist.bed --ofile /lanec3_home/zhangx/diffDomain/data/NHA_vs_DIPGXIII_25000_lss_sv.txt --reso 25000
 ```
 
 ```
